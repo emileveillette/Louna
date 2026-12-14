@@ -113,12 +113,6 @@ Putting sphere Animators to sleep until pickup cut animation time by about 75% (
 - Stylized reflective water.
 - iOS (TestFlight) and Android builds.
 
-## Documentation
-
-- [Technical documentation (PDF)](Docs/Louna_Technical_Documentation.pdf)
-- [Mixamo character setup](Docs/MixamoCharacterSetup.md)
-- [Toon lighting explained (PDF)](Docs/ToonLighting_Explained.pdf)
-
 ## Credits
 
 - Character and animations: [Mixamo](https://www.mixamo.com/).
