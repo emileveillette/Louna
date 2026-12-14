@@ -1,0 +1,22 @@
+{
+    "name": "Louna.Editor",
+    "rootNamespace": "Louna.Editor",
+    "references": [
+        "Unity.InputSystem",
+        "Louna.Gameplay",
+        "Unity.Splines",
+        "Unity.Splines.Editor",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
